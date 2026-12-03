@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.4.3] - 2026-12-03
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -352,7 +354,8 @@ Planned as 0.4.0 (minor release: a new feature).
 - "Test the connection" button; documentation in English and French;
   `LICENSE` and `THIRD_PARTY_NOTICES.md` shipped in the image.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-bsblan/compare/v0.4.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-bsblan/compare/v0.4.3...HEAD
+[0.4.3]: https://github.com/LM1LC3N7/gladys-bsblan/compare/v0.4.2...v0.4.3
 [0.4.2]: https://github.com/LM1LC3N7/gladys-bsblan/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/LM1LC3N7/gladys-bsblan/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/LM1LC3N7/gladys-bsblan/compare/v0.3.4...v0.4.0
